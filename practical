@@ -1,0 +1,247 @@
+Practical no 1
+Building a Simple Financial Model for Project Evaluation.
+
+a. Create a financial model with inputs such as initial investment, annual revenue, operating costs, and project duration.
+Steps:-
+1. Open Microsoft Excel & Create a new blank worksheet for the financial model.
+2. Entered the input data in cells:
+
+b. Use formulas such as NPV (Net Present Value), IRR (Internal Rate of Return), and Payback Period to evaluate the project.
+Steps:-
+1. Create Year - wise Cash flow table.
+2. Year cash flow = Annual Revenue - Annual Operating Costs ($B$2-$B$3).
+3. Before cash inflows, include Year 0 for the initial investment.
+4. Calculate NPV using NPV Function.
+NPV(discount rate, cash flows)- Initial investment
+5. Calculate IRR (Internal Rate of Return) using IRR function.
+ IRR(cash flows)
+=IRR(B8:B13)
+6. Calculate Cumulative Cash Flow for Payback Period & Identify it.
+
+c. Add Conditional Formatting to highlight when the NPV is positive or negative.
+Steps:- 
+1. Select cell where NPV value is stored.
+2. Go to Home → Conditional Formatting → New Rule.
+3. Choose “Format only cells that contain”.
+4. Choose “Format only cells that contain”.
+Set two rules:
+     a. If NPV > 0 → Green Fill.
+     b. If NPV ≤ 0 → Red Fill.
+5. Click OK to apply.
+
+
+Practical no 2
+AIM:- Sensitivity Analysis Using Data Tables 
+a. Create a simple profit model where inputs include sales volume, unit price, and interest rate. 
+b. Use Data Tables to analyze how profit changes when different sales volumes and interest rates are used. 
+c. Set up a two-variable data table: one for interest rates (row) and one for sales volume (column). 
+
+steps:-
+1. Open a new Excel workbook. 
+2. Open a new Excel Sheet & Enter the following inputs: 
+3. Calculate Total Revenue, Total Cost, Interest Amount & Total Profit.
+     ● Total Revenue= Sales Volume * Unit Price 
+     ● Total Cost= Sales Volume * Cost per Unit 
+     ● Interest Amount = Total Revenue * Interest Rate 
+     ● Total Profit= Total Revenue - Total Cost - Interest Amount 
+4. Enter the different sales volume & interest rate values for setting up data table structure. 
+5. In the cell D2 type following formula: =B9
+6. Select from D2 to I6. 
+7. Go to the Data tab on the Ribbon & Click on What-If Analysis & Select Data Table. 
+8. In the dialog box: 
+   ● Row input cell: Click in this box, then click on cell B1 (Sales Volume) 
+   ● Column input cell: Click in this box, then click on cell B4 (Interest Rate) 
+9. Click OK
+
+
+Practical no 3
+aim:- VLOOKUP and INDEX/MATCH for Financial Data Analysis.
+
+a. Create a financial dataset with product names, sales, costs, and profit for multiple periods.
+steps:-
+1. Open Microsoft Excel & Create a new blank worksheet for the financial dataset.
+2. Create a column Product Name, Sales, Costs, Profit, Period and enter the data for respective columns.
+3. Save the workbook.
+
+b. Use VLOOKUP to retrieve the sales figures for a given product name and period.
+steps:-
+1. Use the VLOOKUP function to find the profit based on the model name & period.
+2. Create a column lookup key in the dataset. Concatenate the values of the model name & period. 
+These concatenated values will be the values for the lookup key column.
+3. Enter the following formula in the cell under the profit.
+=VLOOKUP(A2,A2:E19,5,FALSE)
+
+VLOOKUP Syntax:-
+=VLOOKUP(lookup_value,table_array,col_index_num,[range_lookup])
+
+c. Use INDEX/MATCH to find the product with the highest profit for a specific period.
+steps:-
+1. Enter the following formula for INDEX function to return the value at a given location in the range.
+      =INDEX(A2:E19,5,2)
+       INDEX Syntax: 
+       =INDEX(array, row_num, [col_num])
+2. Enter the following formula for the MATCH function to return the position of a value within an array.
+     =MATCH(B26,B2:B4,0)
+      MATCH Syntax: 
+      =MATCH(lookup_value, lookup_array, [match_type])
+
+Practical no 4
+Aim: PivotTable Analysis for Financial Summary.
+
+a. Create a dataset of sales data including sales region, product category, sales amount, and cost. 
+b. Insert a PivotTable to analyze: 
+     ● Total sales by region and product category. 
+     ● Profit margin for each product category. 
+steps:-
+1. Open a new Excel sheet and input the following data: 
+2. Click anywhere inside your dataset. 
+3. Go to the Insert tab on the Excel ribbon.
+4. Click the PivotTable button. A dialog box will appear. 
+5. Ensure the "Select a table or range" field correctly shows your data range.
+6. Choose "New Worksheet" for the PivotTable location and click OK. A new sheet will open with a blank PivotTable and the PivotTable Fields pane. 
+7. From the PivotTable Fields pane, drag Sales Region to the Rows area & Drag Product Category to the Columns area. 
+8. Drag Sales Amount to the Values area. Excel will automatically display a summary showing the total sales for each product category & sales region.
+9. Go to the PivotTable Analyze tab. 
+10.Click on Fields, Items, & Sets and select Calculated Field. 
+11. In the "Insert Calculated Field" dialog box: 
+     ● Name the field "Profit Margin". 
+     ● In the Formula box, enter =(Sales Amount - Cost) / Sales Amount. 
+     ● Click Add, then OK. 
+12. Drag the new field “Profit Margin” into the Values area of the PivotTable.
+13. Right-click on any of the values in the "Sum of Profit Margin" column. 
+14. Select Value Field Settings. 
+15. Click the Number Format button. 
+16.Choose Percentage from the list, set the desired number of decimal places, and click OK.
+
+Practical no 5
+AIM:- What-If Analysis in Excel.
+a.Create a basic financial model (e.g., sales, costs, profit).
+b. Perform a sensitivity analysis by using the Data Table function to see how profit changes with different sales growth rates.
+
+a. Create a basic financial model (e.g., sales, costs, profit).
+Step 1:- open excel and create a spread sheet. 
+Step 2:- create a column price, sales, revenue, cost, profit and enter the values for it.
+
+b. Perform a sensitivity analysis by using the Data Table function to see how profit changes with different sales growth rates.
+Step 1:- in the cell C9 type sales
+Step 2:- from the cell C4:C10 type the values for different sales.
+Step 3:- in the cell D9 type the profit.
+Step 4:- in the cell D10 give the reference of profit cell
+Step 5:- select the data range from C10:D14.
+Step 6:- go to the data tab>what if analysis and select the data table
+Step 7:- in the dialogue box give the reference of cell B2 in column input cell.
+Step 8:- click OK. 
+
+
+Practical no 6
+
+a. Build a scenario analysis using the Scenario Manager for three cases: Best, Base, and Worst Case (change multiple variables at once).
+b. Use What-If Analysis with Goal Seek to find out what sales are needed to achieve a specific profit target.
+
+
+a. Build a scenario analysis using the Scenario Manager for three cases: Best, Base, and Worst Case (change multiple variables at once).
+Step 1:- Prepare Your Worksheet.
+Step 2:- Open the Scenario Manager.
+        Go to Data tab → Forecast group → What-If Analysis → Scenario Manager.
+Step 3:- Add the Best Case Scenario
+      * In Scenario Manager, click Add again.
+      * Name it Best Case.
+      * Use the same changing cells as before.
+      * Enter optimistic values (e.g., higher sales price, more units sold, lower cost per unit).
+      * Click OK.
+Step 4:- Add the average Case Scenario
+      * Click Add → Enter a name (e.g., Average Case).
+      * In Changing cells, select the input cells you want to vary (e.g., Sales Price, Units Sold, Cost per Unit).
+      * Enter the current (realistic) values for each variable.
+      * Click OK.
+Step 5:- Add the Worst Case Scenario
+      * Again, click Add.
+      * Name it Worst Case.
+      * Enter pessimistic values (e.g., lower sales price, fewer units sold, higher cost per unit).
+      * Click OK.
+Step 6:- View Scenarios
+      * In Scenario Manager, select a scenario (Average, Best, Worst) and click Show to see how the results change.
+Step 7:- Generate a Summary Report
+      * In Scenario Manager, click Summary.
+      * Select Scenario Summary (or PivotTable report).
+      * Pick the result/output cell (e.g., Profit).
+      * Excel will generate a new sheet comparing all scenarios side by side.
+
+
+b. Use What-If Analysis with Goal Seek to find out what sales are needed to achieve a specific profit target.
+Step 1:-Set Up Your Excel Sheet.
+Step 2: Open Goal Seek
+      * Click on the Data tab on the Excel Ribbon.
+      * Click What-If Analysis.
+      * Select Goal Seek from the dropdown menu.
+Step 3:- Configure Goal Seek.
+a. In the Goal Seek dialog box:
+      * Set cell: Enter the cell with the profit formula (D2).
+      * To value: Enter the profit target you want to achieve (e.g., 50000).
+      * By changing cell: Enter the cell for sales units (B2).
+Step 4: Run Goal Seek
+      * Click OK.
+      * Excel will automatically adjust the sales units (in B2) to reach the target profit.
+Step 5: Review Results
+      * Once Goal Seek finishes, Excel will show the sales units needed to achieve your target profit.
+
+
+Practical no 7
+
+AIM: 
+a.create a line chart for analyzing revenue over 5 years. 
+b.create a waterfall chart for profit breakdown. 
+c.create a bullet chart for comparing actual vs target profit.
+
+
+a. Create a line chart for analyzing revenue over 5 years. 
+Steps: 
+1. Create a dataset of columns Year, Revenue, Expenses & Profit (Revenue - Expenses) & enter data in it.
+2. Select data A1: B6 including headers.
+3. Go to Insert , In the Charts group, choose a Line with Markers chart. The Line chart will be inserted.
+4. Right click on the line chart & click on Select Data. In the horizontal axis labels Edit Data as 2018-2022.
+5. Enter a Chart Title & Add a trend line and axis labels by clicking on chart elements.
+
+
+b. Create a waterfall chart for profit breakdown. 
+Steps: 
+1. Create a dataset of columns Categories & Amount & enter data in it.
+2. Select data A1: B6 including headers.
+3. Go to Insert , In the Charts group, choose a waterfall chart. The waterfall chart will be inserted.
+4. Add a chart title & data labels.
+
+
+c. Create a bullet chart for comparing actual vs target profit.
+Steps: 
+1. Create a dataset.
+2. Select the entire dataset (A1:B6). Go to Insert –> Charts –> 2D Column –> Stacked Column.
+3. select the chart and go to Design –> Data –> Switch Row/Column.
+4. Click on the Target Value bar. Right-click and select change series chart type & change the Target Value chart type to Stacked Line with Markers and put it on the secondary axis.
+5. select the secondary axis and delete it.
+6. Select the Actual Value bar, right-click and select Change Chart Type. Put Actual Value on the secondary axis.
+7. Select the Value bar, right-click and select Format Data Series & change the Gap Width to 350%.
+8. Select the Target value marker dot, right click and select format data series, select Fill & Line –> Marker –>Marker Options –> Built-in & make changes.
+9. Change the color of the bands to look like a gradient.
+
+
+Practical no 8
+Financial Dashboard Design 
+AIM: Build a simple and effective Profit & Loss dashboard. 
+Steps: 
+1. Create a dataset of columns Year, Revenue, Cost, Operating Expenses & Net Profit (Revenue -Cost- Operating Expenses) (B2-C2-D2) & enter data in it.
+2. In Cell B11, calculate the total Revenue (=SUM(B2: B8)) & highlight it with blue color.
+3. In Cell D11, calculate the total Cost (=SUM(C2: D8)) & highlight it with orange color.
+4. In Cell E11, calculate the total net profit (=SUM(E2: E8)) & highlight it with green color.
+5. In Cell E13, calculate the profit margin (=E11/B11) & highlight it with yellow color.
+6. Select a column Month, Revenue & Net Profit. Go to Insert , In the Charts group, choose a clustered column chart & customize it.
+7. Select a column Month & Revenue. Go to Insert , In the Charts group, choose a pie chart & customize it.
+8.Select a Data range B1:E2. Go to Insert , In the Charts group, choose a waterfall chart & customize it.
+9. Create a pivot table of month & net profit.
+10. In a new sheet, copy KPI’s from the previous sheet & paste it in a new sheet.
+11. Copy & paste all the charts in a new sheet & arrange it in middle section of dashboard.
+12. Copy & paste the pivot table & arrange it in the bottom section of the dashboard.
+13. Go to View & remove the gridlines.
+
+
+
+
